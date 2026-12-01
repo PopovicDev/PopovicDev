@@ -1,6 +1,6 @@
 ◻️ Hi, I'm Milan Popović, student at <i>"ATUSS Belgrade, The School of Electrical and Computer Engineering of Applied Studies"</i> 👨🏻‍🎓<br>
 ◻️ Interested in the world of the Web Development 🖥️<br>
-◻️ Chasing <b>React</b> knowledge 👨🏻‍💻<br>
+◻️ Chasing <b>Next.js & TypeScript</b> knowledge 👨🏻‍💻<br>
 ◻️ Currently working on a bigger project using <b>PERN STACK</b> 🤙🏻
 <!--
 **PopovicDev/PopovicDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
