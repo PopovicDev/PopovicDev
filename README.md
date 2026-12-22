@@ -1,5 +1,5 @@
-◻️ Hi, I'm Milan Popović, student at <i>"ATUSS Belgrade, The School of Electrical and Computer Engineering of Applied Studies"</i> 👨🏻‍🎓<br>
-◻️ Interested in the world of the Web Development 🖥️<br>
+◻️ Hi, I'm Milan Popović, final-year student at <i>"ATUSS Belgrade, The School of Electrical and Computer Engineering of Applied Studies"</i> 👨🏻‍🎓<br>
+◻️ Interested in the world of Web Development 🖥️<br>
 ◻️ Chasing <b>Next.js & TypeScript</b> knowledge 👨🏻‍💻<br>
 ◻️ Currently working on a bigger project using <b>PERN STACK</b> 🤙🏻
 <!--
