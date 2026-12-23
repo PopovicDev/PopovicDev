@@ -1,18 +1,13 @@
-◻️ Hi, I'm Milan Popović, final-year student at <i>"ATUSS Belgrade, The School of Electrical and Computer Engineering of Applied Studies"</i> 👨🏻‍🎓<br>
-◻️ Interested in the world of Web Development 🖥️<br>
-◻️ Chasing <b>Next.js & TypeScript</b> knowledge 👨🏻‍💻<br>
-◻️ Currently working on a bigger project using <b>PERN STACK</b> 🤙🏻
-<!--
-**PopovicDev/PopovicDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Milan
 
-Here are some ideas to get you started:
+Frontend developer from Belgrade, building with React and Next.js.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Built and delivered [matkocentar.rs](https://matkocentar.rs) for a car detailing business
+- Building an e-commerce platform with Next.js and PostgreSQL (private repo)
+- Final-year student at ATUSS Belgrade, currently learning TypeScript
+
+**Stack:** JavaScript · React · Next.js · SCSS · Node.js · Express · PostgreSQL · MySQL
+
+**Looking for:** an internship or junior frontend role, in Belgrade or remote.
+
+[LinkedIn](https://www.linkedin.com/in/popovicdev/) · poppovic.contact@gmail.com
